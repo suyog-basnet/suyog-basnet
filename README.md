@@ -1,216 +1,104 @@
-<div align="center">
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Suyog Basnet</h1>
 
-![Header Wave](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Suyog%20Basnet&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=45)
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=CE+Student;Node.js+%7C+PostgreSQL+%7C+React;CS50x+%7C+System+Design;Building+in+Public" alt="Typing SVG" />
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=suyog-basnet&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170594926%3Fu%3D8a6d4d4e2dc9928ce2a83f2f9acb1af1c7a8b10d%26v%3D4" alt="suyog-basnet hero visual" width="100%" />
+</p>
 
-<br/>
+<p align="center"><b>Suyog Basnet</b> · Frontend or full-stack engineer<br/><sub>Building in public on GitHub.</sub></p>
 
-![Academic](https://img.shields.io/badge/KU-Computer%20Engineering-6D28D9?style=for-the-badge&logo=googlescholar&logoColor=white)
-![Location](https://img.shields.io/badge/Location-Nepal-4C1D95?style=for-the-badge&logo=googlemaps&logoColor=white)
-
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://suyog-portfolio-alpha.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-4C1D95?style=for-the-badge&logo=github&logoColor=white)](https://github.com/suyog-basnet)
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=suyog-basnet&label=Profile%20Views&color=8B5CF6)
-![Followers](https://img.shields.io/github/followers/suyog-basnet?label=Followers&style=for-the-badge&color=7C3AED)
-![Stars](https://img.shields.io/github/stars/suyog-basnet?label=Stars&style=for-the-badge&color=6D28D9)
-
-</div>
-
----
-
-## 🧠 About Me
-
-I'm a Computer Engineering student focused on full-stack development — building with **Node.js, PostgreSQL, React, and TypeScript**, with a growing interest in **system design** and how backend architecture decisions scale under real load. I'm currently working through **CS50x** to strengthen my CS fundamentals (algorithms, memory, data structures) alongside project-based learning.
-
-I care about writing code that's readable six months later, understanding *why* a pattern works before reaching for it, and shipping things that are actually used rather than just demoed.
-
-```yaml
-Currently:
-  strengthening: [Data Structures & Algorithms, System Design, PostgreSQL internals]
-  building: [CS50x projects, personal full-stack apps]
-open_to:
-  - Internships / entry-level SWE roles
-  - Open-source contributions
-  - Collaborations on full-stack or backend-heavy projects
-```
-
----
-
-## 🛠️ Tech Stack
-
-**Languages**
-
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-
-**Backend & Databases**
-
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-
-**Cloud, DevOps & Tooling**
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![OpenGL](https://img.shields.io/badge/OpenGL-%23FFFFFF.svg?style=for-the-badge&logo=opengl)
-
----
-
-## 📚 Core CE Focus
-
-| Domain | Proficiency | Notes |
-|---|---|---|
-| Data Structures & Algorithms | Building | Working through CS50x + practice problems |
-| Relational Databases (PostgreSQL/MySQL) | Comfortable | Used in course & personal projects |
-| Full-Stack Web (React/Node) | Comfortable | Primary stack for personal projects |
-| System Design | Learning | Currently studying fundamentals |
-| DBMS Theory | Comfortable | Coursework-based |
-
----
-
-## 🚀 Featured Projects
+<p align="center"><a href="https://github.com/suyog-basnet">GitHub</a></p>
 
 <details>
-<summary><b>altEco</b> — Alternative eco-friendly product recommendation system</summary>
+<summary><b>🛠️ Languages & Tools</b></summary>
 <br/>
 
-| | |
-|---|---|
-| **Stack** | TypeScript |
-| **Scope** | 2nd Year / 2nd Semester coursework project |
-| **Repository** | [github.com/suyog-basnet/altEco](https://github.com/suyog-basnet/altEco) |
+### Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
 
-A recommendation-style app exploring alternative, eco-friendly product suggestions, built as part of second-year coursework.
+### Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+
+### Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+
+### Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+
+### DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+
+### Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
+
+</details>
+
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=suyog-basnet&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170594926%3Fu%3D8a6d4d4e2dc9928ce2a83f2f9acb1af1c7a8b10d%26v%3D4" alt="suyog-basnet projects visual" />
+</p>
+
+- [altEco](https://github.com/suyog-basnet/altEco) · ★ 0 — II Year/II Semester Project - Alternative Eco-Friendly Product Recommendation System
+- [KUConnect](https://github.com/suyog-basnet/KUConnect) · ★ 0 — 3rd semester project - KUConnect
+- [ShortList](https://github.com/suyog-basnet/ShortList) · ★ 0
+- [learning-java](https://github.com/suyog-basnet/learning-java) · ★ 0
+- [RepoMind](https://github.com/suyog-basnet/RepoMind) · ★ 0
+- [Concert-Festival-Finder](https://github.com/suyog-basnet/Concert-Festival-Finder) · ★ 0
 
 </details>
 
 <details>
-<summary><b>KUConnect</b> — Campus connection platform</summary>
+<summary><b>🧰 Stack</b></summary>
 <br/>
 
-| | |
-|---|---|
-| **Stack** | JavaScript |
-| **Scope** | 3rd semester coursework project |
-| **Repository** | [github.com/suyog-basnet/KUConnect](https://github.com/suyog-basnet/KUConnect) |
-
-A campus-connect style application built as a third-semester group project.
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=suyog-basnet&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170594926%3Fu%3D8a6d4d4e2dc9928ce2a83f2f9acb1af1c7a8b10d%26v%3D4" alt="suyog-basnet stack visual" />
+</p>
 
 </details>
 
----
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
 
-## 🏆 Achievements
+<b>20</b> public repositories, <b>0</b> stars, <b>926</b> contributions in the last year, a longest streak of <b>25</b> days and <b>9</b> followers.
 
-<div align="center">
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=suyog-basnet&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170594926%3Fu%3D8a6d4d4e2dc9928ce2a83f2f9acb1af1c7a8b10d%26v%3D4" alt="suyog-basnet stats visual" />
+</p>
 
-| Recognition | Details |
-|---|---|
-| Pull Shark | GitHub achievement badge |
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=suyog-basnet&theme=nightowl&hide_border=true&cache_seconds=86400" alt="suyog-basnet's GitHub Streak" />
+</p>
 
-</div>
+</details>
 
----
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
 
-## 🎯 Coding Profiles
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=suyog-basnet&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=suyog-basnet&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=suyog-basnet&theme=github-dark&mode=dark" />
+</picture>
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/SlayeR1352/)
+</details>
 
----
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
 
-## 📊 GitHub Analytics
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=suyog-basnet&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170594926%3Fu%3D8a6d4d4e2dc9928ce2a83f2f9acb1af1c7a8b10d%26v%3D4" alt="suyog-basnet social visual" />
+</p>
 
-<div align="center">
+<p align="center"><a href="https://www.linkedin.com/in/suyog-basnet-0746681b9/" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:bsuyog34@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-![GitHub Stats](https://github-readme-stats.shion.dev/api?username=suyog-basnet&theme=radical&hide_border=true&include_all_commits=false&count_private=false&title_color=A78BFA&icon_color=8B5CF6&text_color=E5E7EB&bg_color=0D1117)
+</details>
 
-![Streak Stats](https://streak-stats.demolab.com/?user=suyog-basnet&theme=radical&hide_border=true&background=0D1117&stroke=8B5CF6&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA)
-
-</div>
-
----
-
-
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=suyog-basnet&theme=react-dark&hide_border=true&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=E5E7EB)
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://github.com/suyog-basnet/suyog-basnet/blob/output/github-snake-dark.svg" alt="GitHub Contribution Snake Dark Mode" />
-
-</div>
-
----
-
-## 🎯 Current Focus
-
-```yaml
-learning:
-  - System Design fundamentals
-  - PostgreSQL internals & query optimization
-  - Data Structures & Algorithms (CS50x track)
-
-building:
-  - CS50x coursework projects
-  - Personal full-stack applications (Node.js + React)
-
-exploring:
-  - NestJS for structured backend architecture
-  - TypeScript across the stack
-
-open_to:
-  - Internship / entry-level Software Engineer roles
-  - Open-source collaboration
-  - Pair programming on full-stack projects
-```
-
----
-
-## 🔗 Connect
-
-[![Gmail](https://img.shields.io/badge/Gmail-5B21B6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bsuyog34@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/suyog-basnet-0746681b9)
-[![GitHub](https://img.shields.io/badge/GitHub-4C1D95?style=for-the-badge&logo=github&logoColor=white)](https://github.com/suyog-basnet)
-[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://suyog-portfolio-alpha.vercel.app/)
-
----
-
-<div align="center">
-
-<i>"Debugging is twice as hard as writing the code in the first place. Write code you can debug."</i>
-
-![Footer Wave](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=150&section=footer)
-
-</div>
+<p align="center"><sub>Suyog Basnet · Everything hub generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
