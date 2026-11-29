@@ -82,9 +82,9 @@
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=suyog-basnet&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=suyog-basnet&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=suyog-basnet&theme=github-dark&mode=dark" />
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=suyog-basnet&theme=github-dark&mode=dark" alt="suyog-basnet's Activity Graph" />
+</p>
 </picture>
 
 </details>
