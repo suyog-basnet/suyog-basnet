@@ -81,11 +81,9 @@
 <summary><b>🟩 Activity</b></summary>
 <br/>
 
-<picture>
 <p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=suyog-basnet&theme=github-dark&mode=dark" alt="suyog-basnet's Activity Graph" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=suyog-basnet&theme=neon" alt="suyog-basnet contribution activity" />
 </p>
-</picture>
 
 </details>
 
